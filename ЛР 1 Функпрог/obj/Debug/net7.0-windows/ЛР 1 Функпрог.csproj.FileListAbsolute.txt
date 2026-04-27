@@ -1,0 +1,48 @@
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.exe
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.deps.json
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.runtimeconfig.json
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.dll
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.pdb
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\System.IO.Packaging.dll
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.csproj.AssemblyReference.cache
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\MainWindow.g.cs
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\App.g.cs
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог_MarkupCompile.cache
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\MainWindow.baml
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.g.resources
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.csproj.CopyComplete
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.dll
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\refint\ЛР 1 Функпрог.dll
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.pdb
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Рабочий стол\3 курс\Функпрог\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ref\ЛР 1 Функпрог.dll
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.exe
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.deps.json
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.runtimeconfig.json
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.dll
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\ЛР 1 Функпрог.pdb
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\bin\Debug\net7.0-windows\System.IO.Packaging.dll
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.csproj.AssemblyReference.cache
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\MainWindow.baml
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\MainWindow.g.cs
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\App.g.cs
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог_MarkupCompile.cache
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.g.resources
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.csproj.CopyComplete
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.dll
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\refint\ЛР 1 Функпрог.dll
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.pdb
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ЛР 1 Функпрог.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Рабочий стол\ЛР 1 Функпрог\ЛР 1 Функпрог\obj\Debug\net7.0-windows\ref\ЛР 1 Функпрог.dll

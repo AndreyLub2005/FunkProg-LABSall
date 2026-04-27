@@ -1,0 +1,12 @@
+{
+  "runtimeOptions": {
+    "tfm": "net10.0",
+    "additionalProbingPaths": [
+      "C:\\Users\\andre\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\andre\\.nuget\\packages"
+    ],
+    "configProperties": {
+      "Microsoft.NETCore.DotNetHostPolicy.SetAppPaths": true
+    }
+  }
+}

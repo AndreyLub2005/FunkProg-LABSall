@@ -1,0 +1,36 @@
+﻿<Window x:Class="DocxGeneratorApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Генератор писем" Height="500" Width="400">
+    <Grid Margin="15">
+        <StackPanel>
+            <Label Content="Должность получателя:" />
+            <TextBox x:Name="tbDOLJ" Text="" />
+            
+            <Label Content="ФИО получателя:" />
+            <TextBox x:Name="tbFIO" Text="" />
+
+            <Label Content="Дата написания:" />
+            <TextBox x:Name="tbDATA" Text="" />
+
+            <Label Content="Тема отчета (Отчет о ...):" />
+            <TextBox x:Name="tbTEMA" Text="" />
+
+            <Label Content="Обращение (Уважаемый ...):" />
+            <TextBox x:Name="tbOBR" Text="" />
+
+            <Label Content="Должность отправителя :" />
+            <TextBox x:Name="tbDOLJOT" Text="" />
+
+            <Label Content="ФИО отправителя:" />
+            <TextBox x:Name="tbFIOOT" Text="" />
+
+            <Label Content="ГОД:" />
+            <TextBox x:Name="tbGOD" Text="" />
+
+
+
+            <Button Content="Сгенерировать письмо" Height="35" Margin="0,20,0,0" Click="GenerateBtn_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
