@@ -1,36 +1,126 @@
 ﻿<Window x:Class="DocxGeneratorApp.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Генератор писем" Height="500" Width="400">
+        Title="Генератор писем с интерактивным предпросмотром" Height="814" Width="1171" 
+        WindowStartupLocation="CenterScreen">
+
     <Grid Margin="15">
-        <StackPanel>
-            <Label Content="Должность получателя:" />
-            <TextBox x:Name="tbDOLJ" Text="" />
-            
-            <Label Content="ФИО получателя:" />
-            <TextBox x:Name="tbFIO" Text="" />
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.2*" />
+            <ColumnDefinition Width="0.8*" />
+        </Grid.ColumnDefinitions>
 
-            <Label Content="Дата написания:" />
-            <TextBox x:Name="tbDATA" Text="" />
+        <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto" Margin="0,0,10,0">
+            <StackPanel>
 
-            <Label Content="Тема отчета (Отчет о ...):" />
-            <TextBox x:Name="tbTEMA" Text="" />
+                <GroupBox Header="Быстрое автозаполнение (Шаблоны)" Margin="0,0,0,10" Padding="8" FontWeight="SemiBold">
+                    <StackPanel>
+                        <Label Content="Выберите готовый шаблон данных:" FontWeight="Normal"/>
+                        <ComboBox x:Name="cbTemplates" SelectedIndex="0" Padding="5" SelectionChanged="CbTemplates_SelectionChanged" FontWeight="Normal">
+                            <ComboBoxItem Content="— Не выбрано (Чистый бланк) —"/>
+                            <ComboBoxItem Content="Вариант 1: Поставка IT-оборудования"/>
+                            <ComboBoxItem Content="Вариант 2: Научная конференция"/>
+                        </ComboBox>
+                    </StackPanel>
+                </GroupBox>
 
-            <Label Content="Обращение (Уважаемый ...):" />
-            <TextBox x:Name="tbOBR" Text="" />
+                <GroupBox Header="Информация о получателе" Margin="0,0,0,10" Padding="8" BorderBrush="#CCCCCC">
+                    <StackPanel>
+                        <Label Content="Должность получателя:" Margin="0,2,0,0"/>
 
-            <Label Content="Должность отправителя :" />
-            <TextBox x:Name="tbDOLJOT" Text="" />
+                        <TextBox x:Name="tbDOLJ" Text="" Padding="3"/>
 
-            <Label Content="ФИО отправителя:" />
-            <TextBox x:Name="tbFIOOT" Text="" />
+                        <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                            <Label Content="ФИО получателя" FontWeight="Medium" Padding="5,5,2,5"/>
+                            <TextBlock Text="*" Foreground="Red" FontWeight="Bold" FontSize="14" VerticalAlignment="Center" Cursor="Help"
+                ToolTipService.InitialShowDelay="50"
+                ToolTipService.ShowDuration="10000">
+                                <TextBlock.ToolTip>
+                                    <ToolTip Content="Обязательное поле для заполнения"/>
+                                </TextBlock.ToolTip>
+                            </TextBlock>
+                        </StackPanel>
+                        <TextBox x:Name="tbFIO" Text="" Padding="3"/>
+                    </StackPanel>
+                </GroupBox>
 
-            <Label Content="ГОД:" />
-            <TextBox x:Name="tbGOD" Text="" />
+                <GroupBox Header="Информация об отправителе" Margin="0,0,0,10" Padding="8" BorderBrush="#CCCCCC">
+                    <StackPanel>
+                        <Label Content="Должность отправителя:" Margin="0,2,0,0"/>
+                        <TextBox x:Name="tbDOLJOT" Text="" Padding="3"/>
 
 
+                        <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                            <Label Content="ФИО отправителя" FontWeight="Medium" Padding="5,5,2,5"/>
+                            <TextBlock Text="*" Foreground="Red" FontWeight="Bold" FontSize="14" VerticalAlignment="Center" Cursor="Help"
+                ToolTipService.InitialShowDelay="50"
+                ToolTipService.ShowDuration="10000">
+                                <TextBlock.ToolTip>
+                                    <ToolTip Content="Обязательное поле для заполнения"/>
+                                </TextBlock.ToolTip>
+                            </TextBlock>
+                        </StackPanel>
+                        <TextBox x:Name="tbFIOOT" Text="" Padding="3"/>
+                    </StackPanel>
+                </GroupBox>
 
-            <Button Content="Сгенерировать письмо" Height="35" Margin="0,20,0,0" Click="GenerateBtn_Click"/>
-        </StackPanel>
+                <GroupBox Header="Основное тело письма" Margin="0,0,0,10" Padding="8" BorderBrush="#CCCCCC">
+                    <StackPanel>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="100" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel Grid.Column="0" Margin="0,0,5,0">
+                                <Label Content="Дата написания:"/>
+                                <TextBox x:Name="tbDATA" Text="" Padding="3"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="1">
+                                <Label Content="ГОД:"/>
+                                <TextBox x:Name="tbGOD" Text="2026" Padding="3"/>
+                            </StackPanel>
+                        </Grid>
+
+                        <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                            <Label Content="Тема отчета (Отчет о ...)" FontWeight="Medium" Padding="5,5,2,5"/>
+                            <TextBlock Text="*" Foreground="Red" FontWeight="Bold" FontSize="14" VerticalAlignment="Center" Cursor="Help"
+                                        ToolTipService.InitialShowDelay="50"
+                                        ToolTipService.ShowDuration="10000">
+                                <TextBlock.ToolTip>
+                                    <ToolTip Content="Обязательное поле для заполнения"/>
+                                </TextBlock.ToolTip>
+                            </TextBlock>
+                        </StackPanel>
+                        <TextBox x:Name="tbTEMA" Text="" Padding="3"/>
+
+                        <Label Content="Обращение (Уважаемый ...):" Margin="0,5,0,0"/>
+                        <TextBox x:Name="tbOBR" Text="" Padding="3"/>
+                        
+                        <Label Content="Основной текст письма" Margin="0,5,0,0"/>
+                        <TextBox x:Name="tbOSNTEXT" Text="" Padding="3"/>
+
+                    </StackPanel>
+                </GroupBox>
+
+                <GroupBox Header="Приложения к письму" Margin="0,0,0,10" Padding="5" BorderBrush="#CCCCCC">
+                    <DataGrid x:Name="dgAttachments" AutoGenerateColumns="False" CanUserAddRows="True" Height="130">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Заголовок" Binding="{Binding Title}" Width="*"/>
+                            <DataGridTextColumn Header="Листов" Binding="{Binding Pages}" Width="60"/>
+                            <DataGridTextColumn Header="Текст приложения" Binding="{Binding Content}" Width="2*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </GroupBox>
+
+                <Button Content="Сгенерировать письмо Word" Height="40" Margin="0,10,0,10" 
+                        Click="GenerateBtn_Click" FontSize="14" FontWeight="Bold" Background="#E1E1E1"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <GroupBox Grid.Column="1" Header="Интерактивный предпросмотр структуры документа" Padding="10" Background="#F9F9F9">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <TextBlock x:Name="txtLivePreview" FontFamily="Consolas" FontSize="12" TextWrapping="Wrap" Foreground="#333333" Text="Ожидание ввода данных..."/>
+            </ScrollViewer>
+        </GroupBox>
     </Grid>
 </Window>

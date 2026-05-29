@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 1 Функпрог\\ЛР 1 Функпрог\\ЛР 1 Функпрог.csproj": {}
+    "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 3 Функпрог\\ЛР 1 Функпрог\\ЛР 1 Функпрог.csproj": {}
   },
   "projects": {
-    "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 1 Функпрог\\ЛР 1 Функпрог\\ЛР 1 Функпрог.csproj": {
+    "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 3 Функпрог\\ЛР 1 Функпрог\\ЛР 1 Функпрог.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 1 Функпрог\\ЛР 1 Функпрог\\ЛР 1 Функпрог.csproj",
+        "projectUniqueName": "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 3 Функпрог\\ЛР 1 Функпрог\\ЛР 1 Функпрог.csproj",
         "projectName": "ЛР 1 Функпрог",
-        "projectPath": "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 1 Функпрог\\ЛР 1 Функпрог\\ЛР 1 Функпрог.csproj",
+        "projectPath": "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 3 Функпрог\\ЛР 1 Функпрог\\ЛР 1 Функпрог.csproj",
         "packagesPath": "C:\\Users\\andre\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 1 Функпрог\\ЛР 1 Функпрог\\obj\\",
+        "outputPath": "C:\\Users\\andre\\OneDrive\\Рабочий стол\\ЛР 3 Функпрог\\ЛР 1 Функпрог\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\andre\\AppData\\Roaming\\NuGet\\NuGet.Config",
